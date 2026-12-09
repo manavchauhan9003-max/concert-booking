@@ -33,6 +33,7 @@ export function App() {
         <Toaster
           theme="dark"
           position="top-right"
+          offset={72}
           richColors
           toastOptions={{
             style: {

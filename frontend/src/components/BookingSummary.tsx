@@ -39,7 +39,7 @@ export function BookingSummary({
             Hold locks seats for 5 minutes
           </p>
         </div>
-        <span className="rounded-full border border-violet-500/40 bg-violet-500/15 px-3 py-1 font-mono text-xs font-semibold text-violet-200">
+        <span className="shrink-0 whitespace-nowrap rounded-full border border-violet-500/40 bg-violet-500/15 px-3 py-1 font-mono text-xs font-semibold text-violet-200">
           {selectedSeats.length} / {MAX_SEATS_PER_HOLD}
         </span>
       </div>
@@ -102,13 +102,12 @@ export function BookingSummary({
                 key={seat.id}
                 className="flex items-center justify-between gap-2 rounded-xl border border-white/10 bg-black/35 px-3 py-2 text-xs"
               >
-                <div className="flex items-center gap-2.5">
-                  <span className="rounded-md bg-violet-500/20 px-2 py-0.5 font-semibold text-violet-200">
+                <div className="flex min-w-0 items-center gap-2">
+                  <span className="shrink-0 rounded-md bg-violet-500/20 px-2 py-0.5 font-semibold text-violet-200">
                     {seat.section}
                   </span>
-                  <span className="text-zinc-200">
-                    Row <strong className="text-white">{seat.row}</strong> • Seat{' '}
-                    <strong className="text-white">#{seat.seat_number}</strong>
+                  <span className="whitespace-nowrap text-zinc-200">
+                    R{seat.row} • <strong className="text-white">#{seat.seat_number}</strong>
                   </span>
                 </div>
 
