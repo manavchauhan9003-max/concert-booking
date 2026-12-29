@@ -21,7 +21,7 @@ never sold twice.
 ## Technology stack
 
 Python 3.11+, FastAPI (sync endpoints), SQLAlchemy 2.0 (sync sessions), PostgreSQL via
-`psycopg` v3, Pydantic v2 / pydantic-settings, Uvicorn, Pytest.
+`psycopg` v3, Pydantic v2 / pydantic-settings, Uvicorn, Pytest, deployment in render.
 
 ## Project structure
 
